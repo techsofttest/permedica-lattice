@@ -93,7 +93,7 @@ export function EducationSection() {
           {/* First Card (narrower width, same design) */}
           <div className="relative flex min-h-[420px] flex-col justify-end overflow-hidden rounded-md bg-clinical p-8 text-white sm:p-10">
             <img
-              src="/images/products/hip/ProMotion + RM.png"
+              src="/images/products/hip/ProMotion-RM.png"
               alt="Healthcare professionals learning in a medical environment"
               loading="lazy"
               decoding="async"

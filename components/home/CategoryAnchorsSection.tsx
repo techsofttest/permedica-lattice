@@ -35,7 +35,7 @@ export const SHOWCASE_CATEGORIES: {
           name: "Jump System TRASER",
           subcategory: "Acetabular Cup",
           description: "Acetabular cup system designed for primary and complex hip arthroplasty.",
-          image: "/images/products/hip/Jump System TRASER/JSTraser+vitalXE.png",
+          image: "/images/products/hip/Jump System TRASER/JSTraser-vitalXE.png",
         },
         {
           name: "Acorn TRASER",
@@ -53,7 +53,7 @@ export const SHOWCASE_CATEGORIES: {
           name: "PM ProMotion",
           subcategory: "Revision System",
           description: "Modular hip revision system for complex orthopaedic reconstructions.",
-          image: "/images/products/hip/PM ProMotion/Modulo Trocanterico+tappo.png",
+          image: "/images/products/hip/PM ProMotion/Modulo Trocanterico-tappo.png",
         },
         {
           name: "Exacta HaX-Pore / Plus",
@@ -111,7 +111,7 @@ export const SHOWCASE_CATEGORIES: {
           name: "GKS Butterfly",
           subcategory: "Knee System",
           description: "Total knee system developed for joint stability and mobility.",
-          image: "/images/products/knee/GKS Butterfly/Butterfly Fem+Tibia.png",
+          image: "/images/products/knee/GKS Butterfly/Butterfly Fem-Tibia.png",
         },
         {
           name: "GKS Smart Revision",
@@ -176,19 +176,19 @@ export const SHOWCASE_CATEGORIES: {
           name: "Core + Glenosfera",
           subcategory: "Reverse Shoulder",
           description: "Reverse shoulder configuration from the Permedica shoulder range.",
-          image: "/images/products/shoulder/core+glenosfera1.jpg",
+          image: "/images/products/shoulder/core-glenosfera1.jpg",
         },
         {
           name: "Baseplate 0°",
           subcategory: "Glenoid Component",
           description: "Standard glenoid baseplate component for shoulder reconstruction.",
-          image: "/images/products/shoulder/baseplate0°.png",
+          image: "/images/products/shoulder/baseplate0deg.png",
         },
         {
           name: "Baseplate 10°",
           subcategory: "Glenoid Component",
           description: "Angled glenoid baseplate option for tailored joint alignment.",
-          image: "/images/products/shoulder/baseplate10°.png",
+          image: "/images/products/shoulder/baseplate10deg.png",
         },
         {
           name: "Circular Baseplate",
